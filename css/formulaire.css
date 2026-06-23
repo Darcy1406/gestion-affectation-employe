@@ -1,0 +1,61 @@
+/* .container_formulaire{
+    width: 50%;
+    height: 200px;
+    background: violet;
+} */
+
+#content{
+    transition: all 0.5s ease-out;
+}
+
+.modal-card-body label{
+    font-size: 17px;
+}
+
+/* .corps_modal{
+    transition: all 0.5s ease-out;
+    width: 500px;
+    background-color: #f1f1f1;
+} */
+
+/* Boutton envoie du formulaire employé */
+.btn_submit_employe{
+    margin: 20px;
+}
+
+/* Reherche d'historique entre 2 dates */
+.form_recherche_histo input{
+    display: inline-block;
+    width: 100%;
+    font-size: 18px;
+    background:  none;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid #aaa;
+    padding: 15px;
+    color: #484848;
+}
+
+.form_recherche_histo button{
+    margin: 10px 20px;
+}
+/* --- --- --- --- */
+
+/* Formulaire de l'historique d'un employé */
+.ctn_form_histo_employe{
+    margin-top: 15px;
+    margin-bottom: 25px;
+    height: 50px;
+}
+
+.ctn_form_histo_employe input{
+    display: inline-block;
+    width: 94.8%;
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid #aaa;
+    padding: 15px;
+    font-size: 18px;
+    color: #484848;
+}

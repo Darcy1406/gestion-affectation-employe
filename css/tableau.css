@@ -1,0 +1,103 @@
+.ctn_contenu{
+    position: absolute;
+    top: 38px;
+    right: 10px;
+    width: 85%;
+    /* height: 100px; */
+    /* background-color: aqua; */
+}
+
+.ctn_titre_tableau{
+    background-color: rgb(218, 38, 68);
+    font-size: 20px;
+    color: #f1f1f1;
+}
+
+.container_btn_open_modal{
+    margin-top: 10px;
+    height: 40px;
+    /* background: magenta; */
+}
+
+.container_btn_open_modal button{
+    float: right;
+}
+
+/* .container_tableau table{ 
+    border-bottom: 5px solid #aaa;
+} */
+
+.container_tableau table td{
+    padding: 20px 0;
+    /* color: #f1f1f1; */
+}
+
+.container_tableau table th{
+    font-size: 18px;
+}
+
+/* Conteneur de la recherche du section employé */
+.container_recherche{
+    margin-top: 3px;
+    /* background-color: chartreuse; */
+}
+
+.container_recherche input{
+    display: inline-block;
+    min-width: 500px;
+    width: 95%;
+    /* border: none;
+    outline: none;
+    border-bottom: 4px solid #aaa;
+    background: none;
+    font-size: 18px;
+    padding: 15px;
+    color: #f1f1f1; */
+}
+
+.container_recherche button{
+    display: inline-block;
+    margin-top: 2px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    outline: none;
+    border-radius: 2px;
+    background: none;
+    background-image: url(../ressources/loupe.png);
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+/* Historique d'un employé */
+.message_alert{
+    width: 50%;
+    margin: 100px auto;
+}
+
+.corps_message{
+    background: #0c0a31;
+}
+.corps_message_warning{
+    background: #444d07;
+}
+
+.corps_message p{
+    color: #f1f1f1;
+    font-size: 20px;
+}
+.corps_message_warning p{
+    color: #f1f1f1;
+    font-size: 20px;
+}
+
+@media screen and (max-width : 1480px) {
+    .ctn_contenu{
+        width: 82%;
+    } 
+    /* Recherche du section employé */
+    .container_recherche input{
+        width: 94%;
+    }
+}
